@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evangelion Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <div class="logo">NEON GENESIS EVANGELION</div>
+            <nav>
+                <ul>
+                    <li><a href="#sinopse">Sinopse</a></li>
+                    <li><a href="#personagens">Personagens</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>"O homem teme a escuridão e, por isso, afasta-a com o fogo."</h1>
+        </div>
+    </section>
+
+    <main>
+        <section id="sinopse" class="conteudo-secao">
+            <h2>Sobre a Obra</h2>
+            <p>A trama acompanha Shinji Ikari, um adolescente recrutado pela organização sombria <strong>NERV</strong> para pilotar uma bio-máquina gigante conhecida como Evangelion (EVA) e defender a cidade de Tokyo-3 contra os seres destrutivos chamados <strong>Anjos</strong>.</p>
+        </section>
+
+        <section id="personagens" class="conteudo-secao">
+            <h2>Dê o seu voto nos Personagens</h2>
+            <div class="grid-container">
+                
+                <article class="card">
+                    <div>
+                        <h3>Shinji Ikari</h3>
+                        <p>Piloto do EVA-01. Introspectivo e questionador.</p>
+                    </div>
+                    <div class="votacao">
+                        <button id="btn-like-shinji">👍 <span>0</span></button>
+                        <button id="btn-dislike-shinji">👎 <span>0</span></button>
+                    </div>
+                </article>
+                
+                <article class="card">
+                    <div>
+                        <h3>Rei Ayanami</h3>
+                        <p>Piloto do EVA-00. Silenciosa, enigmática e fria.</p>
+                    </div>
+                    <div class="votacao">
+                        <button id="btn-like-rei">👍 <span>0</span></button>
+                        <button id="btn-dislike-rei">👎 <span>0</span></button>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div>
+                        <h3>Asuka Langley</h3>
+                        <p>Piloto do EVA-02. Orgulhosa e muito competitiva.</p>
+                    </div>
+                    <div class="votacao">
+                        <button id="btn-like-asuka">👍 <span>0</span></button>
+                        <button id="btn-dislike-asuka">👎 <span>0</span></button>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Projeto Escolar de Evangelion.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
